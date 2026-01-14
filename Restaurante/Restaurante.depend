@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1667747282 source:c:\users\arthu\onedrive\documentos\exemplo de aula\restaurante\src\mesaderestaurante.cpp
+	"MesaDeRestaurante.h"
+	<iostream>
+
+1667747105 c:\users\arthu\onedrive\documentos\exemplo de aula\restaurante\include\mesaderestaurante.h
+	"Pedido.h"
+	<vector>
+
+1667507385 c:\users\arthu\onedrive\documentos\exemplo de aula\restaurante\include\pedido.h
+	<string>
+
+1667747114 source:c:\users\arthu\onedrive\documentos\exemplo de aula\restaurante\src\pedido.cpp
+	"Pedido.h"
+
+1667747411 source:c:\users\arthu\onedrive\documentos\exemplo de aula\restaurante\src\restaurante.cpp
+	"Restaurante.h"
+	<iostream>
+	<vector>
+
+1667747411 c:\users\arthu\onedrive\documentos\exemplo de aula\restaurante\include\restaurante.h
+	<vector>
+	"MesaDeRestaurante.h"
+	<list>
+
+1667747652 source:c:\users\arthu\onedrive\documentos\exemplo de aula\restaurante\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<list>
+	"Restaurante.h"
+	"Pedido.h"
+
